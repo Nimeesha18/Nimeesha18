@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi there! 👋 I'm Nimeesha Maran
 
-<!--
-**Nimeesha18/Nimeesha18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electronics and Communication Engineering Student
+🌱 Currently learning C Programming, MATLAB and Electronics.
+💡 Interested in Embedded Systems, Arduino and Problem Solving.
+🚀 Exploring new technologies and building my engineering skills.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👩‍💻 ABOUT ME
+
+🎓 ECE Student
+🔭 Exploring the world of Electronics and Technology.
+🌱 Learning programming and embedded systems.
+💻 Interested in practical engineering projects.
+🎯 Goal: To become a skilled Electronics Engineer.
+
+🛠️ SKILLS AND INTERESTS
+
+-> C Programming
+-> MATLAB
+-> Digital Electronics
+-> Embedded Systems
+-> Arduino (Learning)
+
+📂 MY PROJECTS
+
+-> C Programming Practice
+-> MATLAB Electronics Assignments
+
+🌐 Connect With Me
+LinkedIn: https://www.linkedin.com/in/nimeeshamaran/
+
+⭐ Thanks for visiting my profile!
+Learning, building and growing every day.

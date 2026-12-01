@@ -6,13 +6,16 @@ Hi there! 👋 I'm Nimeesha Maran
 🚀 Exploring new technologies and building my engineering skills.     
 
 
+
 👩‍💻 ABOUT ME     
 
 🎓 ECE Student     
 🔭 Exploring the world of Electronics and Technology.     
 🌱 Learning programming and embedded systems.     
 💻 Interested in practical engineering projects.     
-🎯 Goal: To become a skilled Electronics Engineer.     
+🎯 Goal: To become a skilled Electronics Engineer.  
+
+
 
 🛠️ SKILLS AND INTERESTS     
 
@@ -22,10 +25,14 @@ Hi there! 👋 I'm Nimeesha Maran
 -> Embedded Systems     
 -> Arduino (Learning)     
 
+
+
 📂 MY PROJECTS     
 
 -> C Programming Practice      
 -> MATLAB Electronics Assignments     
+
+
 
 🌐 Connect With Me     
 LinkedIn: https://www.linkedin.com/in/nimeeshamaran     
